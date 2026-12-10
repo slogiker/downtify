@@ -1379,6 +1379,8 @@ class AppState:
     download_sources: Any = None
     external_sync: Optional[ExternalSyncJob] = None
     likes: Optional[LikedTracks] = None
+    playback_store: Any = None
+    jam_store: Any = None
     track_owners: Optional[TrackOwners] = None
     library_visibility: Optional[LibraryVisibility] = None
     manual_playlist_owners: Optional[ManualPlaylistOwners] = None
